@@ -366,6 +366,7 @@ function BottomCTA() {
 function Footer() {
   return (
     <footer className="py-8 text-center text-sm text-neutral-600">
+      © {new Date().getFullYear()}{" "}
       <a
         href="#about"
         className="hover:text-neutral-400 transition-colors"
